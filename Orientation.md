@@ -2,7 +2,7 @@ What is this
 
 Where are repos
 
-What are expectations
+What are expectations when contributing
 - re: how content gets drafted
 - re: AI use
 
